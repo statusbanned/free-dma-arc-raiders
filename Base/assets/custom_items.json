@@ -1,0 +1,4505 @@
+{
+  "schema": "arc_panel_loot_layout",
+  "version": 1,
+  "category_tab_width": 180,
+  "groups": [
+    {
+      "key": "storage",
+      "title": "Containers",
+      "categories": [
+        {
+          "key": "common_containers",
+          "title": "Common Containers",
+          "color": [
+            1.0,
+            0.6215,
+            0.0
+          ],
+          "range_m": 155
+        },
+        {
+          "key": "rare_containers",
+          "title": "Rare Containers",
+          "color": [
+            1.0,
+            0.25,
+            0.15
+          ],
+          "range_m": 155
+        },
+        {
+          "key": "arc_crates",
+          "title": "ARC Crates",
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "range_m": 999
+        }
+      ]
+    },
+    {
+      "key": "loot",
+      "title": "Loot Items",
+      "categories": [
+        {
+          "key": "grey_tier",
+          "title": "Grey Tier",
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "range_m": 2000
+        },
+        {
+          "key": "green_tier",
+          "title": "Green Tier",
+          "color": [
+            0.0,
+            0.8619,
+            0.0619
+          ],
+          "range_m": 2000
+        },
+        {
+          "key": "blue_tier",
+          "title": "Blue Tier",
+          "color": [
+            0.3439,
+            0.9837,
+            1.0
+          ],
+          "range_m": 2000
+        },
+        {
+          "key": "purple_tier",
+          "title": "Purple Tier",
+          "color": [
+            0.7998,
+            0.1701,
+            0.9931
+          ],
+          "range_m": 2000
+        },
+        {
+          "key": "gold_tier",
+          "title": "Gold Tier",
+          "color": [
+            1.0,
+            0.953,
+            0.0
+          ],
+          "range_m": 503
+        },
+        {
+          "key": "blueprints",
+          "title": "Blueprints",
+          "color": [
+            0.482,
+            0.515,
+            1.0
+          ],
+          "range_m": 503
+        },
+        {
+          "key": "plants_fruit",
+          "title": "Plants & Fruit",
+          "color": [
+            0.7662,
+            1.0,
+            0.1782
+          ],
+          "range_m": 2000
+        },
+        {
+          "key": "weapons",
+          "title": "Weapons",
+          "color": [
+            1.0,
+            0.45,
+            0.1
+          ],
+          "range_m": 2000
+        },
+        {
+          "key": "explosives",
+          "title": "Explosives",
+          "color": [
+            0.9,
+            0.15,
+            0.15
+          ],
+          "range_m": 2000
+        }
+      ]
+    },
+    {
+      "key": "world",
+      "title": "World Objects",
+      "categories": [
+        {
+          "key": "useful_objects",
+          "title": "Useful Objects",
+          "color": [
+            0.9655,
+            0.5721,
+            0.8133
+          ],
+          "range_m": 499
+        },
+        {
+          "key": "extraction",
+          "title": "Extraction",
+          "color": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "range_m": 499
+        }
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Raider_AmmoBox_01_Lid_A_Dynamic_C",
+      "label": "AmmoBox",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_AntennaSet_01_Lid_01_A_C",
+      "label": "Antenna",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "contains",
+      "target": "class",
+      "object": "BP_BuriedDetectableItem",
+      "label": "Buried Cache",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Res_Closet_01_A_Lid_01_A_C",
+      "label": "Cabinet",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Car_01_Lid_01_A_C",
+      "label": "Car",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Car_01_Lid_01_C_C",
+      "label": "Car",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_TruckUtility_01_C",
+      "label": "Car",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Rsr_CartShelf_M_01_Drawer_02_C",
+      "label": "Cart",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Wrh_Computer_01_A_C",
+      "label": "Computer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_CartCrate_01_A_C",
+      "label": "Crate",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Crate_M_01_A_C",
+      "label": "Crate",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_SM_Res_CupboardKitchen_Lid_01_175x100_B_C",
+      "label": "Cupboard",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_SM_Res_CupboardKitchen_Lid_01_300x100_B_C",
+      "label": "Cupboard",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Gvt_Desk_01_C",
+      "label": "Desk",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Res_BenchKitchen_175x125_Lid_01_B_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Wrh_Drawers_01_A_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Cmr_Shelf_03_Drawer_C_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Res_BenchKitchen_01_175x125_Lid_01_C_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Res_DrawerMedical_01_A_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Rsr_Cabinet_S_02_A_Blue_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Wrh_Desk_DrawerLarge_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Wrh_Container_L_02_B_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Res_Refrigerator_01_Lid_01_A_C",
+      "label": "Fridge",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Generator_M_02_Lid_01_C",
+      "label": "Generator",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Wrh_TrailerCompressor_M_01_A_C",
+      "label": "Generator",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Rsr_Lockers_01_A_C",
+      "label": "Locker",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Rsr_Lockers_01_A_Green_C",
+      "label": "Locker",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Rsr_Lockers_01_A_BC_School_01_C",
+      "label": "Locker",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "contains",
+      "target": "class",
+      "object": "Raider_MedicalBag",
+      "label": "MedBag",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Raider_MedicalBag_01_Lid_A_Dynamic_C",
+      "label": "MedBag",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Raider_NadeContainer_01_Lid_A_Dynamic_C",
+      "label": "Nade Cont",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_BirdNest_C_C",
+      "label": "Nest",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_BirdNest_B_C",
+      "label": "Nest",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_BirdNest_A_C",
+      "label": "Nest",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Gvt_Machine_M_02_A_LargePanel_C",
+      "label": "Panel",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Gvt_Machine_M_04_A_PanelLarge_Green_C",
+      "label": "Panel",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Gvt_Machine_M_04_A_PanelLarge_C",
+      "label": "Panel",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Cmr_WallAdd_01_A_Lid_01_C",
+      "label": "Panel",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Wrh_WallAdd_M_02_A_C",
+      "label": "Panel",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "contains",
+      "target": "class",
+      "object": "FloodedPowerhousePuzzle",
+      "label": "Puzzle Button",
+      "enabled": false
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_RaiderCache_WA_C",
+      "label": "Raider Cache",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_RaiderCacheSelfDestruct_WA_C",
+      "label": "Raider Cache",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_RaiderCacheFirstWave_WA_C",
+      "label": "Raider Cache",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Gvt_Server_01_x400z250_Door_Black_C",
+      "label": "Server",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Gvt_Server_01_x400z250_Door_C",
+      "label": "Server",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_SolarPanelHatch_02_B_C",
+      "label": "Solar Panel",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_SolarPanelHatch_03_B_C",
+      "label": "Solar Panel",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Gvt_BinTrash_01_A_C",
+      "label": "Trash",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Res_BenchKitchen_01_175x125_D_C",
+      "label": "BenchKitchen",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Sct_Crate_01_A_C",
+      "label": "Crate",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_ConsoleChestDrawer_01_A_C",
+      "label": "Console",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_StackingBox_Lid_A_C",
+      "label": "StackingBox",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Res_Suitcase_01_Lid_A_C",
+      "label": "Suitcase",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Trashcan_01_A_C",
+      "label": "Trashcan",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "rare_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Raider_Backpack_Dynamic_C",
+      "label": "Backpack",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "rare_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Rsr_WeaponsRack_01_Dynamic_C",
+      "label": "Security Breach",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "rare_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Raider_WeaponCase_01_Lid_A_01_Dynamic_C",
+      "label": "WeaponCase",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "rare_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Raider_WeaponCase_01_Lid_A_01_DynamicHigh_C",
+      "label": "WeaponCase",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "rare_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Raider_WeaponCase_01_Lid_A_Dynamic_C",
+      "label": "WeaponCase",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "arc_crates",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_ARC_CargoShip_C",
+      "label": "Courier",
+      "enabled": false
+    },
+    {
+      "group": "storage",
+      "category": "arc_crates",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_ARCHusk_Medium_WA_C",
+      "label": "Husk",
+      "enabled": false
+    },
+    {
+      "group": "storage",
+      "category": "arc_crates",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_ARCHusk_Small_WA_C",
+      "label": "Husk",
+      "enabled": false
+    },
+    {
+      "group": "storage",
+      "category": "arc_crates",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_Husk_BaronHead_C",
+      "label": "Husk",
+      "enabled": false
+    },
+    {
+      "group": "storage",
+      "category": "arc_crates",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_StunningHuskMedium_WA_01_C",
+      "label": "Husk",
+      "enabled": false
+    },
+    {
+      "group": "storage",
+      "category": "arc_crates",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_StunningHuskSmall_WA_C",
+      "label": "Husk",
+      "enabled": false
+    },
+    {
+      "group": "storage",
+      "category": "arc_crates",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_Probe_02_C",
+      "label": "Probe",
+      "enabled": false
+    },
+    {
+      "group": "storage",
+      "category": "arc_crates",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_ProbeCrashed_02_C",
+      "label": "Probe",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Adrenaline Shot",
+      "label": "Adrenaline Shot",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Angled Grip I",
+      "label": "Angled Grip I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Bandage",
+      "label": "Bandage",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Binoculars",
+      "label": "Binoculars",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Bloated Tuna Can",
+      "label": "Bloated Tuna Can",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Chemicals",
+      "label": "Chemicals",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Coffee Pot",
+      "label": "Coffee Pot",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Compensator I",
+      "label": "Compensator I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Damaged Fireball Burner",
+      "label": "Damaged Fireball Burner",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Damaged Hornet Driver",
+      "label": "Damaged Hornet Driver",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Damaged Leaper Pulse Unit",
+      "label": "Damaged Leaper Pulse Unit",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Damaged Rocketeer Driver",
+      "label": "Damaged Rocketeer Driver",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Damaged Wasp Driver",
+      "label": "Damaged Wasp Driver",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Door Blocker",
+      "label": "Door Blocker",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Dusty Film Reel",
+      "label": "Dusty Film Reel",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Empty Wine Bottle",
+      "label": "Empty Wine Bottle",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ESR Analyzer",
+      "label": "ESR Analyzer",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Expired Pasta",
+      "label": "Expired Pasta",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Extended Light Mag I",
+      "label": "Extended Light Mag I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Extended Medium Mag I",
+      "label": "Extended Medium Mag I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Extended Shotgun Mag I",
+      "label": "Extended Shotgun Mag I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Fabric",
+      "label": "Fabric",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Faded Photograph",
+      "label": "Faded Photograph",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ferro",
+      "label": "Ferro",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Firecracker",
+      "label": "Firecracker",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Free Loadout Augment",
+      "label": "Free Loadout Augment",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Gas Grenade",
+      "label": "Gas Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Gas Grenade Trap",
+      "label": "Gas Grenade Trap",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Gas Mine",
+      "label": "Gas Mine",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Hairpin",
+      "label": "Hairpin",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Heavy Ammo",
+      "label": "Heavy Ammo",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Kettle",
+      "label": "Kettle",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Li'l Smoke Grenade",
+      "label": "Li'l Smoke Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Light Ammo",
+      "label": "Light Ammo",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Light Impact Grenade",
+      "label": "Light Impact Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Medium Ammo",
+      "label": "Medium Ammo",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Metal Parts",
+      "label": "Metal Parts",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Moisture Meter",
+      "label": "Moisture Meter",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Noisemaker",
+      "label": "Noisemaker",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Old World Books",
+      "label": "Old World Books",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Possibly Toxic Plant",
+      "label": "Possibly Toxic Plant",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Remote Raider Flare",
+      "label": "Remote Raider Flare",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Resin",
+      "label": "Resin",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rubber Duck",
+      "label": "Rubber Duck",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rubber Parts",
+      "label": "Rubber Parts",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Assorted Seeds",
+      "label": "Seeds",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "\"Wind Sprite\" Ship Model",
+      "label": "Ship Model",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Shotgun Ammo",
+      "label": "Shotgun Ammo",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Shotgun Choke I",
+      "label": "Shotgun Choke I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Stable Stock I",
+      "label": "Stable Stock I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Stitcher",
+      "label": "Stitcher",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_WeaponActor_SMG_LowTier_01_C",
+      "label": "Stitcher I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Torn Book",
+      "label": "Torn Book",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Vertical Grip I",
+      "label": "Vertical Grip I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "grey_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Volcanic Rock",
+      "label": "Volcanic Rock",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ruined Handcuffs",
+      "label": "Ruined Handcuffs",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Air Freshener",
+      "label": "Air Freshener",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Angled Grip II",
+      "label": "Angled Grip II",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Anvil",
+      "label": "Anvil",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ARC Alloy",
+      "label": "ARC Alloy",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Arpeggio",
+      "label": "Arpeggio",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Barricade Kit",
+      "label": "Barricade Kit",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Battery",
+      "label": "Battery",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Burned ARC Circuitry",
+      "label": "Burned ARC Circuitry",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Burletta",
+      "label": "Burletta",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Camera Lens",
+      "label": "Camera Lens",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Candle Holder",
+      "label": "Candle Holder",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Canister",
+      "label": "Canister",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Cat Bed",
+      "label": "Cat Bed",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Compensator II",
+      "label": "Compensator II",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Crash Mat",
+      "label": "Crash Mat",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Crude Explosives",
+      "label": "Crude Explosives",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Crumpled Plastic Bottle",
+      "label": "Crumpled Plastic Bottle",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Damaged ARC Motion Core",
+      "label": "Damaged ARC Motion Core",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Dart Board",
+      "label": "Dart Board",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Deflated Football",
+      "label": "Deflated Football",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Dried-Out ARC Resin",
+      "label": "Dried-Out ARC Resin",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Duct Tape",
+      "label": "Duct Tape",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Durable Cloth",
+      "label": "Durable Cloth",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Electrical Components",
+      "label": "Electrical Components",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Extended Light Mag II",
+      "label": "Extended Light Mag II",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Extended Medium Mag II",
+      "label": "Extended Medium Mag II",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Extended Shotgun Mag II",
+      "label": "Extended Shotgun Mag II",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Fireball Burner",
+      "label": "Fireball Burner",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Fruit Mix",
+      "label": "Fruit Mix",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Garlic Press",
+      "label": "Garlic Press",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Herbal Bandage",
+      "label": "Herbal Bandage",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Household Cleaner",
+      "label": "Household Cleaner",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ice Cream Scooper",
+      "label": "Ice Cream Scooper",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Il Toro",
+      "label": "Il Toro",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Light Bulb",
+      "label": "Light Bulb",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Light Shield",
+      "label": "Light Shield",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Looting Mk. 1",
+      "label": "Looting Mk. 1",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Lure Grenade",
+      "label": "Lure Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Magnet",
+      "label": "Magnet",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Mechanical Components",
+      "label": "Mechanical Components",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Metal Brackets",
+      "label": "Metal Brackets",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Number Plate",
+      "label": "Number Plate",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Oil",
+      "label": "Oil",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Painted Box",
+      "label": "Painted Box",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Patrol Car Key",
+      "label": "Patrol Car Key",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Plastic Parts",
+      "label": "Plastic Parts",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Pop Trigger",
+      "label": "Pop Trigger",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Poster of Natural Wonders",
+      "label": "Poster of Natural Wonders",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Pottery",
+      "label": "Pottery",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Pulse Mine",
+      "label": "Pulse Mine",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Recorder",
+      "label": "Recorder",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ripped Safety Vest",
+      "label": "Ripped Safety Vest",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ruined Baton",
+      "label": "Ruined Baton",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ruined Parachute",
+      "label": "Ruined Parachute",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ruined Tactical Vest",
+      "label": "Ruined Tactical Vest",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rusted Bolts",
+      "label": "Rusted Bolts",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Seeker Grenade",
+      "label": "Seeker Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Shaker",
+      "label": "Shaker",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Shield Recharger",
+      "label": "Shield Recharger",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "\"Twilight Compass\" Ship Model",
+      "label": "Ship Model",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Shotgun Choke II",
+      "label": "Shotgun Choke II",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Shrapnel Grenade",
+      "label": "Shrapnel Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Silencer I",
+      "label": "Silencer I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Simple Gun Parts",
+      "label": "Simple Gun Parts",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Snap Blast Grenade",
+      "label": "Snap Blast Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Snitch Scanner",
+      "label": "Snitch Scanner",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Spotter Relay",
+      "label": "Spotter Relay",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Stable Stock II",
+      "label": "Stable Stock II",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Steel Spring",
+      "label": "Steel Spring",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Stella Montis Assembly Admin Key",
+      "label": "Stella Montis Assembly Admin Key",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Surge Coil",
+      "label": "Surge Coil",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Tattered Clothes",
+      "label": "Tattered Clothes",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Tick Pod",
+      "label": "Tick Pod",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Vertical Grip II",
+      "label": "Vertical Grip II",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Very Comfortable Pillow",
+      "label": "Very Comfortable Pillow",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "White Flag",
+      "label": "White Flag",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "green_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Wires",
+      "label": "Wires",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Damaged Snitch Scanner",
+      "label": "Damaged Snitch Scanner",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Advanced ARC Powercell",
+      "label": "Advanced ARC Powercell",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Advanced Electrical Components",
+      "label": "Advanced Electrical Components",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Advanced Mechanical Components",
+      "label": "Advanced Mechanical Components",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Alarm Clock",
+      "label": "Alarm Clock",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Angled Grip III",
+      "label": "Angled Grip III",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Antiseptic",
+      "label": "Antiseptic",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ARC Circuitry",
+      "label": "ARC Circuitry",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ARC Coolant",
+      "label": "ARC Coolant",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ARC Flex Rubber",
+      "label": "ARC Flex Rubber",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ARC Motion Core",
+      "label": "ARC Motion Core",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ARC Performance Steel",
+      "label": "ARC Performance Steel",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ARC Powercell",
+      "label": "ARC Powercell",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ARC Synthetic Resin",
+      "label": "ARC Synthetic Resin",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "ARC Thermo Lining",
+      "label": "ARC Thermo Lining",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Bicycle Pump",
+      "label": "Bicycle Pump",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Blaze Grenade",
+      "label": "Blaze Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Blaze Grenade Trap",
+      "label": "Blaze Grenade Trap",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Broken Flashlight",
+      "label": "Broken Flashlight",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Broken Guidance System",
+      "label": "Broken Guidance System",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Broken Handheld Radio",
+      "label": "Broken Handheld Radio",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Broken Taser",
+      "label": "Broken Taser",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Canto",
+      "label": "Canto",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Combat Mk. 2",
+      "label": "Combat Mk. 2",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Compensator III",
+      "label": "Compensator III",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Coolant",
+      "label": "Coolant",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Cooling Coil",
+      "label": "Cooling Coil",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Cooling Fan",
+      "label": "Cooling Fan",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Cracked Bioscanner",
+      "label": "Cracked Bioscanner",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Damaged Heat Sink",
+      "label": "Damaged Heat Sink",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Defibrillator",
+      "label": "Defibrillator",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Diving Goggles",
+      "label": "Diving Goggles",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Dog Collar",
+      "label": "Dog Collar",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Energy Clip",
+      "label": "Energy Clip",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Expired Respirator",
+      "label": "Expired Respirator",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Explosive Compound",
+      "label": "Explosive Compound",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Explosive Mine",
+      "label": "Explosive Mine",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Extended Medium Mag III",
+      "label": "Extended Medium Mag III",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Film Reel",
+      "label": "Film Reel",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Fine Wristwatch",
+      "label": "Fine Wristwatch",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Firefly Burner",
+      "label": "Firefly Burner",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Fireworks Box",
+      "label": "Fireworks Box",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Frequency Modulation Box",
+      "label": "Frequency Modulation Box",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Fried Motherboard",
+      "label": "Fried Motherboard",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Frying Pan",
+      "label": "Frying Pan",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Headphones",
+      "label": "Headphones",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Heavy Fuze Grenade",
+      "label": "Heavy Fuze Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Heavy Gun Parts",
+      "label": "Heavy Gun Parts",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Hornet Driver",
+      "label": "Hornet Driver",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Humidifier",
+      "label": "Humidifier",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Industrial Battery",
+      "label": "Industrial Battery",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Industrial Charger",
+      "label": "Industrial Charger",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Industrial Magnet",
+      "label": "Industrial Magnet",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Jolt Mine",
+      "label": "Jolt Mine",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Laboratory Reagents",
+      "label": "Laboratory Reagents",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Launcher Ammo",
+      "label": "Launcher Ammo",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Light Gun Parts",
+      "label": "Light Gun Parts",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Looting Mk. 2",
+      "label": "Looting Mk. 2",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Medium Gun Parts",
+      "label": "Medium Gun Parts",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Medium Shield",
+      "label": "Medium Shield",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Microscope",
+      "label": "Microscope",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Mini Centrifuge",
+      "label": "Mini Centrifuge",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Mod Components",
+      "label": "Mod Components",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Motor",
+      "label": "Motor",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Music Album",
+      "label": "Music Album",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Music Box",
+      "label": "Music Box",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Muzzle Brake III",
+      "label": "Muzzle Brake III",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Osprey",
+      "label": "Osprey",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Playing Cards",
+      "label": "Playing Cards",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Polluted Air Filter",
+      "label": "Polluted Air Filter",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Portable TV",
+      "label": "Portable TV",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Power Bank",
+      "label": "Power Bank",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Power Cable",
+      "label": "Power Cable",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Processor",
+      "label": "Processor",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Projector",
+      "label": "Projector",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Radio",
+      "label": "Radio",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Radio Relay",
+      "label": "Radio Relay",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rattler",
+      "label": "Rattler",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Raider Hatch Key",
+      "label": "Raider Hatch Key",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Red Coral Jewelry",
+      "label": "Red Coral Jewelry",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Remote Control",
+      "label": "Remote Control",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Renegade",
+      "label": "Renegade",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rocket Thruster",
+      "label": "Rocket Thruster",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rope",
+      "label": "Rope",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rosary",
+      "label": "Rosary",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rotary Encoder",
+      "label": "Rotary Encoder",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rubber Pad",
+      "label": "Rubber Pad",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ruined Accordion",
+      "label": "Ruined Accordion",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ruined Riot Shield",
+      "label": "Ruined Riot Shield",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rusted Gear",
+      "label": "Rusted Gear",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rusted Shut Medical Kit",
+      "label": "Rusted Shut Medical Kit",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rusted Tools",
+      "label": "Rusted Tools",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Sample Cleaner",
+      "label": "Sample Cleaner",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Sensors",
+      "label": "Sensors",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Sentinel Firing Core",
+      "label": "Sentinel Firing Core",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "\"Velocity\" Ship Model",
+      "label": "Ship Model",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Shotgun Choke III",
+      "label": "Shotgun Choke III",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Showstopper",
+      "label": "Showstopper",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Shredder Gyro",
+      "label": "Shredder Gyro",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Signal Amplifier",
+      "label": "Signal Amplifier",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Silver Teaspoon Set",
+      "label": "Silver Teaspoon Set",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Smoke Grenade",
+      "label": "Smoke Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Speaker Component",
+      "label": "Speaker Component",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Spectrometer",
+      "label": "Spectrometer",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Spring Cushion",
+      "label": "Spring Cushion",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Statuette",
+      "label": "Statuette",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Sterilized Bandage",
+      "label": "Sterilized Bandage",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Surge Shield Recharger",
+      "label": "Surge Shield Recharger",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Surveyor Vault",
+      "label": "Surveyor Vault",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Synthesized Fuel",
+      "label": "Synthesized Fuel",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Syringe",
+      "label": "Syringe",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Tactical Mk. 2",
+      "label": "Tactical Mk. 2",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Tagging Grenade",
+      "label": "Tagging Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Telemetry Transceiver",
+      "label": "Telemetry Transceiver",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Thermostat",
+      "label": "Thermostat",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Toaster",
+      "label": "Toaster",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Torn Blanket",
+      "label": "Torn Blanket",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Torrente",
+      "label": "Torrente",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Trailblazer",
+      "label": "Trailblazer",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Trigger 'Nade",
+      "label": "Trigger 'Nade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Turbo Pump",
+      "label": "Turbo Pump",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Unusable Weapon",
+      "label": "Unusable Weapon",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Vase",
+      "label": "Vase",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Venator",
+      "label": "Venator",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Vita Shot",
+      "label": "Vita Shot",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Voltage Converter",
+      "label": "Voltage Converter",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Wasp Driver",
+      "label": "Wasp Driver",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Water Filter",
+      "label": "Water Filter",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Water Pump",
+      "label": "Water Pump",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "blue_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Zipline",
+      "label": "Zipline",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Assessor Matrix",
+      "label": "Assessor Matrix",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Bastion Cell",
+      "label": "Bastion Cell",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Bettina",
+      "label": "Bettina",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Bobcat",
+      "label": "Bobcat",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Bombardier Cell",
+      "label": "Bombardier Cell",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Breathtaking Snow Globe",
+      "label": "Breathtaking Snow Globe",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Combat Mk. 3 (Aggressive)",
+      "label": "Combat Mk. 3 (Aggressive)",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Complex Gun Parts",
+      "label": "Complex Gun Parts",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Exodus Modules",
+      "label": "Exodus Modules",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Extended Barrel",
+      "label": "Extended Barrel",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Fossilized Lightning",
+      "label": "Fossilized Lightning",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Geiger Counter",
+      "label": "Geiger Counter",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Heavy Shield",
+      "label": "Heavy Shield",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Ion Sputter",
+      "label": "Ion Sputter",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Lance's Mixtape (5th edition)",
+      "label": "Lance's Mixtape (5th edition)",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Leaper Pulse Unit",
+      "label": "Leaper Pulse Unit",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Lightweight Stock",
+      "label": "Lightweight Stock",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Looting Mk. 3 (Survivor)",
+      "label": "Looting Mk. 3 (Survivor)",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Magnetic Accelerator",
+      "label": "Magnetic Accelerator",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Magnetron",
+      "label": "Magnetron",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Photoelectric Cloak",
+      "label": "Photoelectric Cloak",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Power Rod",
+      "label": "Power Rod",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Rocketeer Driver",
+      "label": "Rocketeer Driver",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "\"Sirena Dorata\" Ship Model",
+      "label": "Ship Model",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Shotgun Silencer",
+      "label": "Shotgun Silencer",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Spectrum Analyzer",
+      "label": "Spectrum Analyzer",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Tactical Mk. 3 (Defensive)",
+      "label": "Tactical Mk. 3 (Defensive)",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Tactical Mk. 3 (Healing) Blueprint",
+      "label": "Tactical Mk. 3 (Healing) Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Tactical Mk. 3 (Revival)",
+      "label": "Tactical Mk. 3 (Revival)",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Tactical Mk. 3 (Smoke)",
+      "label": "Tactical Mk. 3 (Smoke)",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Tempest",
+      "label": "Tempest",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Vaporizer Regulator",
+      "label": "Vaporizer Regulator",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Vita Spray",
+      "label": "Vita Spray",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Vulcano",
+      "label": "Vulcano",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "purple_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Wolfpack",
+      "label": "Wolfpack",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "gold_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Aphelion",
+      "label": "Aphelion",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "gold_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Dolabra",
+      "label": "Dolabra",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "gold_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Equalizer",
+      "label": "Equalizer",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "gold_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Kinetic Converter",
+      "label": "Kinetic Converter",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "gold_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Matriarch Reactor",
+      "label": "Matriarch Reactor",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "gold_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "“Leviathan's Crown” Ship Model",
+      "label": "Ship Model",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "gold_tier",
+      "match": "exact",
+      "target": "item",
+      "object": "Snap Hook",
+      "label": "Snap Hook",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Anvil Blueprint",
+      "label": "Anvil Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Aphelion Blueprint",
+      "label": "Aphelion Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Bettina Blueprint",
+      "label": "Bettina Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Blaze Grenade Blueprint",
+      "label": "Blaze Grenade Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Blue Light Stick Blueprint",
+      "label": "Blue Light Stick Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Bobcat Blueprint",
+      "label": "Bobcat Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Compensator III Blueprint",
+      "label": "Compensator III Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Complex Gun Parts Blueprint",
+      "label": "Complex Gun Parts Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Deadline Blueprint",
+      "label": "Deadline Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Defibrillator Blueprint",
+      "label": "Defibrillator Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Explosive Mine Blueprint",
+      "label": "Explosive Mine Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Extended Light Mag II Blueprint",
+      "label": "Extended Light Mag II Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Gas Mine Blueprint",
+      "label": "Gas Mine Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Green Light Stick Blueprint",
+      "label": "Green Light Stick Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Heavy Gun Parts Blueprint",
+      "label": "Heavy Gun Parts Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Lightweight Stock Blueprint",
+      "label": "Lightweight Stock Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Light Gun Parts Blueprint",
+      "label": "Light Gun Parts Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Looting Mk. 3 (Survivor) Blueprint",
+      "label": "Looting Mk. 3 (Survivor) Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Osprey Blueprint",
+      "label": "Osprey Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Project Heartwood Blueprints",
+      "label": "Project Heartwood Blueprints",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Pulse Mine Blueprint",
+      "label": "Pulse Mine Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Seeker Grenade Blueprint",
+      "label": "Seeker Grenade Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Showstopper Blueprint",
+      "label": "Showstopper Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Silencer II Blueprint",
+      "label": "Silencer II Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Stable Stock II Blueprint",
+      "label": "Stable Stock II Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Tactical Mk. 3 (Defensive) Blueprint",
+      "label": "Tactical Mk. 3 (Defensive) Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Tactical Mk.3 (Revival) Blueprint",
+      "label": "Tactical Mk.3 (Revival) Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Tactical Mk.3 (Smoke) Blueprint",
+      "label": "Tactical Mk.3 (Smoke) Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Trailblazer Blueprint",
+      "label": "Trailblazer Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Venator Blueprint",
+      "label": "Venator Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Vertical Grip III Blueprint",
+      "label": "Vertical Grip III Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Vita Shot Blueprint",
+      "label": "Vita Shot Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Vita Spray Blueprint",
+      "label": "Vita Spray Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "blueprints",
+      "match": "exact",
+      "target": "item",
+      "object": "Wolfpack Blueprint",
+      "label": "Wolfpack Blueprint",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "item",
+      "object": "Agave",
+      "label": "Agave",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "item",
+      "object": "Apricot",
+      "label": "Apricot",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_Apricot_C",
+      "label": "Apricot",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_Fertilizer_C",
+      "label": "Fertilizer",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "item",
+      "object": "Fertilizer",
+      "label": "Fertilizer",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_Raider_FruitBasket_01_Dynamic_C",
+      "label": "Fruit Basket",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "item",
+      "object": "Lemon",
+      "label": "Lemon",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_Lemon_C",
+      "label": "Lemon Tree",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_Moss_C",
+      "label": "Moss",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_Moss_Rock_C",
+      "label": "Moss",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_GreatMullein_C",
+      "label": "Mullein",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "item",
+      "object": "Great Mullein",
+      "label": "Mullein",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_MushroomCluster_01_A_C",
+      "label": "Mushroom",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_MushroomCluster_01_A_C8",
+      "label": "Mushroom",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "item",
+      "object": "Mushroom",
+      "label": "Mushroom",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageContainer_Olive_C",
+      "label": "Olive Tree",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "item",
+      "object": "Olives",
+      "label": "Olives",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "item",
+      "object": "Prickly Pear",
+      "label": "Prickly Pear",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "plants_fruit",
+      "match": "exact",
+      "target": "item",
+      "object": "Roots",
+      "label": "Roots",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Kettle",
+      "label": "Kettle",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Rattler",
+      "label": "Rattler",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Arpeggio",
+      "label": "Arpeggio",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Tempest",
+      "label": "Tempest",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Bettina",
+      "label": "Bettina",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Ferro",
+      "label": "Ferro",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Renegade",
+      "label": "Renegade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Aphelion",
+      "label": "Aphelion",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Stitcher",
+      "label": "Stitcher",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_WeaponActor_SMG_LowTier_01_C",
+      "label": "Stitcher I",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Canto",
+      "label": "Canto",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Bobcat",
+      "label": "Bobcat",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Il Toro",
+      "label": "Il Toro",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Vulcano",
+      "label": "Vulcano",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Dolabra",
+      "label": "Dolabra",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Hairpin",
+      "label": "Hairpin",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Burletta",
+      "label": "Burletta",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Venator",
+      "label": "Venator",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Anvil",
+      "label": "Anvil",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Torrente",
+      "label": "Torrente",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Osprey",
+      "label": "Osprey",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "weapons",
+      "match": "exact",
+      "target": "item",
+      "object": "Equalizer",
+      "label": "Equalizer",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Light Impact Grenade",
+      "label": "Light Impact Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Heavy Fuze Grenade",
+      "label": "Heavy Fuze Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Blaze Grenade",
+      "label": "Blaze Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Gas Grenade",
+      "label": "Gas Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Showstopper",
+      "label": "Showstopper",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Snap Blast Grenade",
+      "label": "Snap Blast Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Seeker Grenade",
+      "label": "Seeker Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Shrapnel Grenade",
+      "label": "Shrapnel Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Trigger 'Nade",
+      "label": "Trigger 'Nade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Trailblazer",
+      "label": "Trailblazer",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Wolfpack",
+      "label": "Wolfpack",
+      "enabled": true
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Lure Grenade",
+      "label": "Lure Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Li'l Smoke Grenade",
+      "label": "Li'l Smoke Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Smoke Grenade",
+      "label": "Smoke Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Tagging Grenade",
+      "label": "Tagging Grenade",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Firecracker",
+      "label": "Firecracker",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Explosive Mine",
+      "label": "Explosive Mine",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Gas Mine",
+      "label": "Gas Mine",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Jolt Mine",
+      "label": "Jolt Mine",
+      "enabled": false
+    },
+    {
+      "group": "loot",
+      "category": "explosives",
+      "match": "exact",
+      "target": "item",
+      "object": "Pulse Mine",
+      "label": "Pulse Mine",
+      "enabled": false
+    },
+    {
+      "group": "world",
+      "category": "useful_objects",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_Carryable_Object_C",
+      "label": "FieldCrate",
+      "enabled": false
+    },
+    {
+      "group": "world",
+      "category": "useful_objects",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_Carry_FuelCell_Generic_C",
+      "label": "Fuel Cell",
+      "enabled": false
+    },
+    {
+      "group": "world",
+      "category": "useful_objects",
+      "match": "contains",
+      "target": "class",
+      "object": "BP_PowerStation",
+      "label": "Fuel Cell Insert",
+      "enabled": false
+    },
+    {
+      "group": "world",
+      "category": "useful_objects",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_PuzzleButton_C",
+      "label": "Puzzle Button",
+      "enabled": true
+    },
+    {
+      "group": "world",
+      "category": "useful_objects",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_ResupplyDrop_C",
+      "label": "Resupply Drop",
+      "enabled": false
+    },
+    {
+      "group": "world",
+      "category": "useful_objects",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SupplyCallStation_C",
+      "label": "Supply Station",
+      "enabled": false
+    },
+    {
+      "group": "world",
+      "category": "extraction",
+      "match": "exact",
+      "target": "class",
+      "object": "MapMarkerProxy",
+      "label": "Extract Entrance",
+      "enabled": false
+    },
+    {
+      "group": "world",
+      "category": "extraction",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageExtractionPoint_Hatch",
+      "label": "Hatch",
+      "enabled": false
+    },
+    {
+      "group": "world",
+      "category": "extraction",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageExtractionPoint_Metro_C",
+      "label": "Metro Extract",
+      "enabled": false
+    },
+    {
+      "group": "world",
+      "category": "extraction",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SalvageExtractionContainer_MultiProbe_C",
+      "label": "FlyExtraction",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Rsr_Cabinet_S_02_A_Green_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Wrh_Machine_M_02_DoorLeft_C",
+      "label": "Machine",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_VentMachineLarge_02_A_C",
+      "label": "VentMachine",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Gvt_CenterBench_M_01_A_C",
+      "label": "Drawer",
+      "enabled": true
+    },
+    {
+      "group": "storage",
+      "category": "common_containers",
+      "match": "exact",
+      "target": "class",
+      "object": "BP_SocketContainer_Rsr_Cabinet_M_01_C",
+      "label": "Cabinet",
+      "enabled": true
+    }
+  ]
+}

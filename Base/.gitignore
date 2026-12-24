@@ -1,0 +1,9 @@
+/build/
+/.build/
+/tests/.build/
+/tests/bin/
+*.obj
+*.log
+panel.ini
+imgui.ini
+.vs/

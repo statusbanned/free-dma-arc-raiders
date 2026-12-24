@@ -1,0 +1,25 @@
+# zword: локальный кэш/стор анализа (сотни МБ)
+.zword/
+
+# Сборка и артефакты (дублирует Base/.gitignore на случай сборки из корня arc)
+Base/build/
+Base/.build/
+Base/tests/.build/
+Base/tests/bin/
+Base/build.zip
+*.obj
+*.dmp
+
+# Локальные настройки, логи, состояние UI
+panel.ini
+imgui.ini
+*.log
+basepanel.log
+basepanel-crash.log
+
+# Python / OS
+__pycache__/
+*.pyc
+Thumbs.db
+Desktop.ini
+
