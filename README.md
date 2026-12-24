@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0ea5e9?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64">
   <img src="https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20">
   <img src="https://img.shields.io/badge/DMA-read--only-22c55e?style=for-the-badge" alt="Read-only DMA">
+  <a href="https://www.virustotal.com/gui/file/b648983e950751ba6ecc12bc7e0a9736ec4bee90e2cf8d81bb01ac4f342c1682?nocache=1"><img src="https://img.shields.io/badge/VirusTotal-ArcDMA.exe%20report-394EFF?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal report"></a>
 </p>
 
 > [!IMPORTANT]
@@ -72,6 +73,18 @@
 - **DMA:** устройство, совместимое с MemProcFS; необходимые runtime-файлы (`vmm.dll`, `leechcore.dll`, `FTD3XX.dll`, `FTD3XXWU.dll`, `dma_backend.dll`, `info.db`) уже входят в релиз
 - **MAKCU** *(опционально)*: COM-устройство для вывода движений AimBot (скорость 4 000 000 или 115 200 бод)
 - **Для сборки из исходников:** Visual Studio с компонентом «Разработка классических приложений на C++» и CMake
+
+---
+
+## 🛡 Проверка на VirusTotal
+
+Отчёт о проверке исполняемого файла **`ArcDMA.exe`**:
+
+- **SHA-256:** `b648983e950751ba6ecc12bc7e0a9736ec4bee90e2cf8d81bb01ac4f342c1682`
+- **VirusTotal:** [открыть отчёт ArcDMA.exe](https://www.virustotal.com/gui/file/b648983e950751ba6ecc12bc7e0a9736ec4bee90e2cf8d81bb01ac4f342c1682?nocache=1)
+
+> [!WARNING]
+> Отчёт VirusTotal не гарантирует полную безопасность файла. Перед запуском проверяйте исходный код и при необходимости собирайте проект самостоятельно.
 
 ---
 

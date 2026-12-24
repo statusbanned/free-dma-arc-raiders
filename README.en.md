@@ -12,6 +12,7 @@
   <img src="https://img.shields.io/badge/platform-Windows%2010%2F11%20x64-0ea5e9?style=for-the-badge&logo=windows&logoColor=white" alt="Windows x64">
   <img src="https://img.shields.io/badge/C%2B%2B-20-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++20">
   <img src="https://img.shields.io/badge/DMA-read--only-22c55e?style=for-the-badge" alt="Read-only DMA">
+  <a href="https://www.virustotal.com/gui/file/b648983e950751ba6ecc12bc7e0a9736ec4bee90e2cf8d81bb01ac4f342c1682?nocache=1"><img src="https://img.shields.io/badge/VirusTotal-ArcDMA.exe%20report-394EFF?style=for-the-badge&logo=virustotal&logoColor=white" alt="VirusTotal report"></a>
 </p>
 
 > [!IMPORTANT]
@@ -71,6 +72,18 @@ over the game window. Built with **C++20**, **Dear ImGui**, **D3D11** and the **
 - **DMA:** MemProcFS-compatible device; the required runtime files (`vmm.dll`, `leechcore.dll`, `FTD3XX.dll`, `FTD3XXWU.dll`, `dma_backend.dll`, `info.db`) are included in the release
 - **MAKCU** *(optional)*: COM device for AimBot output (4,000,000 or 115,200 baud)
 - **Building from source:** Visual Studio with "Desktop development with C++" and CMake
+
+---
+
+## 🛡 VirusTotal Check
+
+Report for the **`ArcDMA.exe`** executable:
+
+- **SHA-256:** `b648983e950751ba6ecc12bc7e0a9736ec4bee90e2cf8d81bb01ac4f342c1682`
+- **VirusTotal:** [open the ArcDMA.exe report](https://www.virustotal.com/gui/file/b648983e950751ba6ecc12bc7e0a9736ec4bee90e2cf8d81bb01ac4f342c1682?nocache=1)
+
+> [!WARNING]
+> A VirusTotal report does not guarantee that a file is completely safe. Review the source code or build the project yourself before running it.
 
 ---
 
