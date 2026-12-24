@@ -1,4 +1,8 @@
 <p align="center">
+  <b>Русский</b> · <a href="README.en.md">English</a>
+</p>
+
+<p align="center">
   <img src="docs/banner.svg" alt="Free DMA Arc Raiders" width="100%">
 </p>
 
